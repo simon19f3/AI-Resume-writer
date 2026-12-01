@@ -1,51 +1,40 @@
-# Virtual environments
-job_agent_env/
-venv/
-env/
-.venv/
-
-# Python cache and compiled files
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-*.pyc
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
 
-# IDE and editor files
+# Virtual environments
+venv/
+env/
+
+# VSCode
 .vscode/
-.idea/
-*.swp
-*.swo
-*~
 
-# OS generated files
+# Mac / Linux system files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+*.swp
 
-# Environment variables
-.env
-.venv
+# Chroma 
+chroma_db/
+
+# Gradio cache
+gradio_cached_examples/
+
+# Checkpoints / LangGraph memory
+*.checkpoint
+checkpoints/
 
 # Logs
 *.log
+
+# Local environment variables
+.env
+
+# Frontend dependencies 
+node_modules/
+.next/
+package-lock.json
+next-env.d.ts
+eslint.config.mjs
+postcss.config.mjs

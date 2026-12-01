@@ -1,5 +1,5 @@
 from langchain_core.prompts import ChatPromptTemplate
-from llm.ollama_client import llm
+from services.rag_service import llm 
 
 def resume_generator(state):
     prompt = ChatPromptTemplate.from_template(
