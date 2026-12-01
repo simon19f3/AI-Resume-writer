@@ -1,4 +1,4 @@
-# LangGraph Resume Writer
+# Resume Writer
 
 LangGraph Resume Writer is a full-stack AI career assistant that turns a user's skills and experience into job-specific application content. It combines a Next.js interface, a FastAPI backend, LangGraph workflow orchestration, Google Gemini through LangChain, and ChromaDB-backed profile retrieval.
 
